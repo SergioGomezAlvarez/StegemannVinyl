@@ -131,7 +131,7 @@ body {
     background: #fff;
     padding: 1.5rem;
     border-radius: 16px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
     text-align: center;
 }
 
@@ -153,4 +153,3 @@ body {
     text-align: center;
     color: #6b7280;
 }
-
