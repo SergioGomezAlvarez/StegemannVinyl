@@ -6,12 +6,12 @@
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-text">
-                <h1>Ontdek de magie<br>van vinyl</h1>
+                <h1>Unveil the magic<br>of vinyl</h1>
                 <p>
-                    Duik in de wereld van klassieke en nieuwe albums op vinyl
-                    bij onze platenzaak van vader en zoon Stegemann.
+                    Dive in the world of classic and new albums on vinyl
+                    at our record shop of father and son Stegemann.
                 </p>
-                <a href="#" class="btn btn-primary">Bekijk collectie</a>
+                <a href="#" class="btn btn-primary">Reveal collection</a>
             </div>
 
             <div class="hero-image">
@@ -21,10 +21,10 @@
         </div>
     </section>
 
-    <!-- NIEUW BINNEN -->
+    <!-- NEW ARRIVALS -->
     <section class="products">
         <div class="container">
-            <h2>Nieuw Binnen</h2>
+            <h2>New Arrivals</h2>
 
             <div class="product-grid">
 
@@ -34,7 +34,7 @@
                     <h3>Finally Rich</h3>
                     <p>Chief Keef · Rap · 2012</p>
                     <span class="price">€ 29,99</span>
-                    <a href="#" class="btn btn-secondary">Bekijk</a>
+                    <a href="#" class="btn btn-secondary">View</a>
                 </article>
 
                 <article class="product-card">
@@ -43,7 +43,7 @@
                     <h3>We Don't Trust You</h3>
                     <p>Future, Metro Boomin · Rap · 2024</p>
                     <span class="price">€ 34,99</span>
-                    <a href="#" class="btn btn-secondary">Bekijk</a>
+                    <a href="#" class="btn btn-secondary">View</a>
                 </article>
 
                 <article class="product-card">
@@ -52,7 +52,7 @@
                     <h3>Astroworld</h3>
                     <p>Travis Scott · Rap · 2018</p>
                     <span class="price">€ 24,99</span>
-                    <a href="#" class="btn btn-secondary">Bekijk</a>
+                    <a href="#" class="btn btn-secondary">View</a>
                 </article>
 
             </div>
