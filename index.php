@@ -44,6 +44,42 @@
             </div>
         </div>
     </section>
+    <!-- Our Vinyl Products -->
+    <section class="vinyl-products">
+        <div class="container">
+            <h2>Our Vinyl Products</h2>
+
+            <p class="section-intro">
+                Discover our carefully curated collection of vinyl records, ranging from timeless classics to modern
+                pressings.
+            </p>
+
+            <a href="<?php echo get_post_type_archive_link('product'); ?>" class="btn btn-primary">
+                View all products
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about-us">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>
+                    Stegemann Vinyl is driven by a passion for analog sound and authentic listening experiences.
+                    We believe vinyl tells a story — not just through music, but through texture, artwork, and history.
+                </p>
+                <p>
+                    Whether you're a collector or just starting out, we aim to bring you quality records you’ll love.
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/vinyl-with-hand.jpg"
+                    alt="About Stegemann Vinyl">
+            </div>
+        </div>
+    </section>
 
 </main>
 
