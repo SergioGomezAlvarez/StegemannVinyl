@@ -30,7 +30,7 @@ get_header();
 
             <div class="contact-info">
                 <p><strong>Email:</strong> info@stegemannvinyl.nl</p>
-                <p><strong>Adres:</strong> Jouw Straat 12, 1234 AB, Nederland</p>
+                <p><strong>Adres:</strong> Kreytacker 12, 1234 AB, Nederland</p>
             </div>
         </div>
     </section>

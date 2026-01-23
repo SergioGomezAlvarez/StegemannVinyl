@@ -4,7 +4,7 @@
 
     <section class="products">
         <div class="container">
-            <h2>New Arrivals</h2>
+            <h2>Nieuw Binnen</h2>
 
             <div class="product-grid">
 
@@ -31,7 +31,7 @@
                             <p><?php echo wp_trim_words(get_the_content(), 10); ?></p>
 
                             <a href="<?php the_permalink(); ?>" class="btn btn-secondary">
-                                View
+                                Bekijk product
                             </a>
                         </article>
 
@@ -47,15 +47,15 @@
     <!-- Our Vinyl Products -->
     <section class="vinyl-products">
         <div class="container">
-            <h2>Our Vinyl Products</h2>
+            <h2>Onze Vinyl Producten</h2>
 
             <p class="section-intro">
-                Discover our carefully curated collection of vinyl records, ranging from timeless classics to modern
-                pressings.
+                Ontdek onze uitgebreide collectie vinyl platen, zorgvuldig geselecteerd
+                voor de echte muziekliefhebber.
             </p>
 
             <a href="<?php echo get_post_type_archive_link('product'); ?>" class="btn btn-primary">
-                View all products
+                Bekijk alle producten
             </a>
         </div>
     </section>
@@ -64,13 +64,14 @@
     <section class="about-us">
         <div class="container about-grid">
             <div class="about-text">
-                <h2>About Us</h2>
+                <h2>Over Ons</h2>
                 <p>
-                    Stegemann Vinyl is driven by a passion for analog sound and authentic listening experiences.
-                    We believe vinyl tells a story — not just through music, but through texture, artwork, and history.
+                    Stegemann Vinyl is opgericht uit passie voor muziek en de unieke ervaring
+                    die vinyl biedt.
                 </p>
                 <p>
-                    Whether you're a collector or just starting out, we aim to bring you quality records you’ll love.
+                    Wij geloven in de kracht van analoge geluiden en streven ernaar om
+                    vinyl toegankelijk te maken voor iedereen.
                 </p>
             </div>
 
